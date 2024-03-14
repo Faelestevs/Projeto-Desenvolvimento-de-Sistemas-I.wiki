@@ -9,4 +9,4 @@ ou mais agentes externos a esse sistema. Representa um relato de uso de certa fu
 Vender, comprar, experimentar peças, parcelar, repor peças do vestuário, controlar fluxo de caixa, gerenciar o relacionamento com os clientes, atender às necessidades da loja.
 
 ## 3. Atores diretamente relacionados com os casos de uso do sistemas:
-Gisele (ator primário), funcionários, clientes, fornecedores.
+Gisele, funcionários, clientes(ator primário), fornecedores.
