@@ -8,5 +8,7 @@ ou mais agentes externos a esse sistema. Representa um relato de uso de certa fu
 ## 2. Casos de uso do sistema: 
 Vender, comprar, experimentar peças, parcelar, repor peças do vestuário, controlar fluxo de caixa, gerenciar o relacionamento com os clientes, atender às necessidades da loja.
 
+### Cliente compra um produto
+
 ## 3. Atores diretamente relacionados com os casos de uso do sistemas:
 Gisele, funcionários, clientes(ator primário), fornecedores.
