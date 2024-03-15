@@ -1,4 +1,4 @@
-# Encontrar e definir os Casos de uso do sistema
+# Encontrar e definir os casos de uso do sistema
 
 ## 1. O que são casos de uso: 
 
