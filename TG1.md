@@ -22,13 +22,14 @@ Funcionário realiza a vistoria visual das peças presentes e faltantes no mostr
 
 ### Gerente realiza a divulgação do seu negócio
 
-Por meio do sistema de CRM, a gerente divulga os materiais promocionais para os clientes que já compraram na sua loja e para as redes sociais com o objetivo de buscar clientes potenciais...
+Por meio do sistema de CRM, a gerente divulga os materiais promocionais para os clientes que já compraram na sua loja e para as redes sociais com o objetivo de buscar novos clientes potenciais. O sistema irá divulgar diferentes materiais de acordo com o perfil do cliente, recomendando peças semelhantes ou sugerindo alternativas.
 
 ### Gerente realiza o pedido com o fornecedor
 
 A gerente acessa o sistema de estoque para realizar a consulta dos itens faltantes, por meio do sistema de fluxo de caixa será verificado a necessidade da compra de novos produtos, comprar mais ou menos de determinado produto com base nos dados de desempenho das vendas. Por meio dos dados, o responsável irá tomar a melhor decisão do que deve ser pedido e encaminhar ao fornecedor.
 
 ## 3. Atores diretamente relacionados com os casos de uso do sistemas:
+
 - Gisele (Gerente); 
 - Funcionários; 
 - Clientes (Ator Primário); 
