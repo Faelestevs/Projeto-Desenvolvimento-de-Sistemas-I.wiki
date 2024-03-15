@@ -9,7 +9,7 @@ ou mais agentes externos a esse sistema. Representa um relato de uso de certa fu
 
 ### Cliente compra um produto
 
-Cliente escolhe o produto e se encaminha ao caixa, o vendedor escaneia os produtos e registra no sistema de cobrança, pede para o cliente informar o CPF, informa o valor total ao cliente e pergunta a forma de pagamento, caso seja no cartão: cliente realiza o pagamento na máquina de cartão e aguarda o aprovação do pagamento. Caso seja em dinheiro: cliente entrega o dinheiro e o vendedor entrega o troco se necessário. Caso seja por transferência por PIX: o vendedor gera o código QR code para o cliente escanear e realizar o pagamento, o vendedor aguarda confirmação pelo sistema. Após isso, o sistema irá emitir a nota fiscal e o vendedor entrega ao cliente e finaliza o processo. 
+Cliente escolhe o produto e se encaminha ao caixa, o vendedor escaneia os produtos e registra no sistema de cobrança, pede para o cliente informar o CPF, informa o valor total ao cliente e pergunta a forma de pagamento, caso seja no cartão: cliente realiza o pagamento na máquina de cartão e aguarda o aprovação do pagamento. Caso seja em dinheiro: cliente entrega o dinheiro e o vendedor entrega o troco se necessário. Caso seja por transferência por PIX: o vendedor gera o código QR code para o cliente escanear e realizar o pagamento, o vendedor aguarda confirmação pelo sistema. Após isso, o sistema irá emitir a nota fiscal e a nota fiscal de devolução, o vendedor entrega ao cliente e finaliza o processo. 
 
 
 ### Cliente realiza a troca do produto
