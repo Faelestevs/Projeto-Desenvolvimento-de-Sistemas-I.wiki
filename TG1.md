@@ -32,5 +32,4 @@ A gerente acessa o sistema de estoque para realizar a consulta dos itens faltant
 
 - Gisele (Gerente); 
 - Funcionários; 
-- Clientes (Ator Primário); 
-- Fornecedores.
+- Clientes (Ator Primário).
