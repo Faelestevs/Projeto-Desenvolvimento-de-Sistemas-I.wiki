@@ -33,3 +33,7 @@ A gerente acessa o sistema de estoque para realizar a consulta dos itens faltant
 - Gisele (Gerente); 
 - Funcionários; 
 - Clientes (Ator Primário).
+
+## 4. Diagrama de Casos de Uso
+
+![UCD drawio (1)](https://github.com/Faelestevs/Projeto-Desenvolvimento-de-Sistemas-I/assets/158126344/4ee889b4-9e53-4bfc-9899-caeeca4e1121)
