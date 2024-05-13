@@ -1,3 +1,3 @@
 # Diagrama de Sequência de Projeto
 
-![Diagrama de Sequência de Projeto](https://github.com/Faelestevs/Projeto-Desenvolvimento-de-Sistemas-I/assets/158126344/01e0cf25-4eb1-4ade-9d24-c0af6e15c19f)
+![Diagrama de Sequência](https://github.com/Faelestevs/Projeto-Desenvolvimento-de-Sistemas-I/assets/158126344/0e6b608f-e688-4062-8f81-1dc34f1d47bb)
